@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34009.444
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Havayar.Web", "Havayar.Web\Havayar.Web.csproj", "{DCA185B8-DBA7-4160-9E8E-F97507BF49A4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Havayar.Repository", "..\Havayar.Repository\Havayar.Repository.csproj", "{569D2AE4-C92B-47B5-B826-CA867B665EF8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Havayar.Service", "..\Havayar.Service\Havayar.Service.csproj", "{C4C640D5-32C3-4469-8E6C-D4635B06855E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Havayar.Data", "..\Havayar.Data\Havayar.Data.csproj", "{2A9AE638-B22C-47C1-9E8D-3EAD18D6DB9D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Havayar.ViewModel", "..\Havayar.ViewModel\Havayar.ViewModel.csproj", "{91DB1271-1B93-41A3-908B-B082E08E5751}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DCA185B8-DBA7-4160-9E8E-F97507BF49A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCA185B8-DBA7-4160-9E8E-F97507BF49A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCA185B8-DBA7-4160-9E8E-F97507BF49A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCA185B8-DBA7-4160-9E8E-F97507BF49A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{569D2AE4-C92B-47B5-B826-CA867B665EF8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{569D2AE4-C92B-47B5-B826-CA867B665EF8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{569D2AE4-C92B-47B5-B826-CA867B665EF8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{569D2AE4-C92B-47B5-B826-CA867B665EF8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C4C640D5-32C3-4469-8E6C-D4635B06855E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4C640D5-32C3-4469-8E6C-D4635B06855E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4C640D5-32C3-4469-8E6C-D4635B06855E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4C640D5-32C3-4469-8E6C-D4635B06855E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2A9AE638-B22C-47C1-9E8D-3EAD18D6DB9D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A9AE638-B22C-47C1-9E8D-3EAD18D6DB9D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A9AE638-B22C-47C1-9E8D-3EAD18D6DB9D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A9AE638-B22C-47C1-9E8D-3EAD18D6DB9D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{91DB1271-1B93-41A3-908B-B082E08E5751}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{91DB1271-1B93-41A3-908B-B082E08E5751}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{91DB1271-1B93-41A3-908B-B082E08E5751}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{91DB1271-1B93-41A3-908B-B082E08E5751}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CB476125-00F9-4452-9612-64C410E00FA1}
+	EndGlobalSection
+EndGlobal
